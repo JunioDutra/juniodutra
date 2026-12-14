@@ -1,7 +1,7 @@
 +++
 title = 'The Mortal Q7 Box Said Allwinner H313. Linux Found a Rockchip RK3518'
 date = 2026-12-14T18:00:00-03:00
-draft = true
+draft = false
 +++
 
 The first time I got a perfect SHA-256 match on the microSD card, I thought I was done. I unplugged the TV box, pushed the card into its slot, plugged the power back in and watched the Google TV logo appear. Again.
